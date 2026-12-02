@@ -1,10 +1,10 @@
-# StreamDriveBench
+# StreamDriveBench: One Event, Three Tests, One Blind Spot
 
 ## One Event, Three Tests, One Blind Spot
 
 StreamDriveBench is an event-centric benchmark for multimodal large language models (MLLMs) that understand driving video streams. It evaluates three complementary temporal abilities around the same driving context.
 
-![StreamDriveBench overview](assets/streamdrivebench-overview.svg)
+![StreamDriveBench overview](assets/teaser.png)
 
 | Task | Question | Evaluation target |
 | --- | --- | --- |
