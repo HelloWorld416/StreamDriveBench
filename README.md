@@ -12,6 +12,8 @@ Reliable understanding of driving video streams requires MLLMs to interpret cont
 To address this gap, we introduce StreamDriveBench, an event-centric benchmark linking three complementary tasks through shared driving-event transitions. History QA grounds current states using past observations; Prediction QA anticipates short-term future outcomes; and Event QA requires responding when a specified event first becomes observable, while remaining silent beforehand or if it never occurs. StreamDriveBench comprises 1,935 human-verified QA pairs across 815 event groups and 14 driving-event categories, drawn from 648 videos spanning 100 hours.
 Our extensive evaluations reveal a substantial gap between current MLLMs and human experts in driving-event understanding. Despite achieving promising performance in historical understanding and future prediction, MLLMs exhibit a critical blind spot in timely event confirmation, revealing limited proactive responsiveness in streaming scenarios. These findings highlight the importance of StreamDriveBench in advancing the study of evidence-grounded understanding and proactive responses in driving video streams.
 
+---
+
 | Task | Question | Evaluation target |
 | --- | --- | --- |
 | **History QA** | What is happening now, given earlier observations? | Grounded understanding of the observed past |
