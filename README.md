@@ -1,4 +1,5 @@
 # StreamDriveBench: One Event, Three Tests, One Blind Spot
+
 > StreamDriveBench is an event-centric benchmark for multimodal large language models (MLLMs) that understand driving video streams. It evaluates three complementary temporal abilities around the same driving context.
 
 <p align="center">
@@ -6,6 +7,7 @@
 </p>
 
 ## Abstract
+
 Reliable understanding of driving video streams requires MLLMs to interpret continuously evolving driving events, which is critical for safe driving assistance. Such understanding involves three complementary temporal perspectives: interpreting the past, recognizing the present, and anticipating the future. However, existing driving and streaming benchmarks largely evaluate these capabilities separately, leaving it unclear whether models can consistently understand, anticipate, and timely confirm the same event.
 To address this gap, we introduce StreamDriveBench, an event-centric benchmark linking three complementary tasks through shared driving-event transitions. History QA grounds current states using past observations; Prediction QA anticipates short-term future outcomes; and Event QA requires responding when a specified event first becomes observable, while remaining silent beforehand or if it never occurs. StreamDriveBench comprises 1,935 human-verified QA pairs across 815 event groups and 14 driving-event categories, drawn from 648 videos spanning 100 hours. 
 Our extensive evaluations reveal a substantial gap between current MLLMs and human experts in driving-event understanding. Despite achieving promising performance in historical understanding and future prediction, MLLMs exhibit a critical blind spot in timely event confirmation, revealing limited proactive responsiveness in streaming scenarios. These findings highlight the importance of StreamDriveBench in advancing the study of evidence-grounded understanding and proactive responses in driving video streams.
@@ -84,7 +86,16 @@ The scripts expect locally installed model environments and do not download mode
 
 The public evaluation entry points cover locally hosted open-source models and open model implementations, including Qwen3-VL, Qwen3.5, Molmo2, Cosmos-Reason2, InternVideo3, Penguin-VL, InternVL, MiniCPM-V, StreamForest, VideoChat-Online, and OneStreamer. Model weights and dataset media must be obtained separately from their respective projects.
 
+## Qualitative results
+
+Two driving-event examples illustrate event-linked History, Prediction, and Event QA, with temporally aligned video frames, ground-truth answers, and model responses.
+
+<p align="center">
+  <img src="assets/sample_vis.png" width="85%" alt="Comp">
+</p>
+
 ## Data
+
 Data will be available soon.
 
 ## Paper and citation
