@@ -1,13 +1,14 @@
 # StreamDriveBench: One Event, Three Tests, One Blind Spot
-StreamDriveBench is an event-centric benchmark for multimodal large language models (MLLMs) that understand driving video streams. It evaluates three complementary temporal abilities around the same driving context.
+> StreamDriveBench is an event-centric benchmark for multimodal large language models (MLLMs) that understand driving video streams. It evaluates three complementary temporal abilities around the same driving context.
 
-![StreamDriveBench overview](assets/teaser.png)
+<p align="center">
+  <img src="assets/teaser.png" width="85%" alt="StreamDriveBench overview">
+</p>
 
 ## Abstract
 Reliable understanding of driving video streams requires MLLMs to interpret continuously evolving driving events, which is critical for safe driving assistance. Such understanding involves three complementary temporal perspectives: interpreting the past, recognizing the present, and anticipating the future. However, existing driving and streaming benchmarks largely evaluate these capabilities separately, leaving it unclear whether models can consistently understand, anticipate, and timely confirm the same event.
 To address this gap, we introduce StreamDriveBench, an event-centric benchmark linking three complementary tasks through shared driving-event transitions. History QA grounds current states using past observations; Prediction QA anticipates short-term future outcomes; and Event QA requires responding when a specified event first becomes observable, while remaining silent beforehand or if it never occurs. StreamDriveBench comprises 1,935 human-verified QA pairs across 815 event groups and 14 driving-event categories, drawn from 648 videos spanning 100 hours. 
 Our extensive evaluations reveal a substantial gap between current MLLMs and human experts in driving-event understanding. Despite achieving promising performance in historical understanding and future prediction, MLLMs exhibit a critical blind spot in timely event confirmation, revealing limited proactive responsiveness in streaming scenarios. These findings highlight the importance of StreamDriveBench in advancing the study of evidence-grounded understanding and proactive responses in driving video streams.
-
 
 | Task | Question | Evaluation target |
 | --- | --- | --- |
@@ -19,7 +20,9 @@ The three task families are associated with driving events and temporally ground
 
 ## Benchmark Statistics
 
-![Statistics](assets/benchmark_statistics.png)
+<p align="center">
+  <img src="assets/benchmark_statistics.png" width="85%" alt="Statistics">
+</p>
 
 - **1,935** human-verified QA pairs across the three task families
 - **815** event groups, including **444** groups with all three task families
@@ -27,22 +30,11 @@ The three task families are associated with driving events and temporally ground
 - **14** driving-event categories and **360K** evaluated frames
 - 1 Hz visual observations with causal evaluation windows
 
-This GitHub repository is a **code-only release**. It contains the open-source model evaluation code and protocol utilities. The QA annotations, labels, frame inventories, model outputs, and source videos are distributed separately under their applicable data terms.
+> Comparison of driving-language and general streaming-video benchmarks.
 
-## Repository layout
-
-```text
-StreamDriveBench/
-├── assets/                 # README figures
-├── experiments/            # Open-source model evaluation entry points
-├── scripts/                # Open-source evaluation launchers and utilities
-├── src/sdb_release/        # Release loading and protocol utilities
-├── open_source_models/     # Source snapshots for the open streaming models
-├── requirements.txt
-└── README.md
-```
-
-The repository excludes QA data, evaluation outputs, local runtime wheels, credentials, caches, and closed-source API evaluation code. The source repository therefore remains suitable for a public clone.
+<p align="center">
+  <img src="assets/Comparison.png" width="85%" alt="Comp">
+</p>
 
 ## Installation
 
@@ -94,7 +86,8 @@ The scripts expect locally installed model environments and do not download mode
 
 The public evaluation entry points cover locally hosted open-source models and open model implementations, including Qwen3-VL, Qwen3.5, Molmo2, Cosmos-Reason2, InternVideo3, Penguin-VL, InternVL, MiniCPM-V, StreamForest, VideoChat-Online, and OneStreamer. Model weights and dataset media must be obtained separately from their respective projects.
 
-Closed-source API and gateway evaluation scripts are not included in this repository.
+## Data
+Data will be available soon.
 
 ## Paper and citation
 
