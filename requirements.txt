@@ -1,0 +1,5 @@
+# Use the existing SDB environment and its established VLM runtimes.
+# Do not globally upgrade Transformers: Molmo uses PIE's isolated 4.57.1 runtime.
+Pillow>=10
+# Evaluation additionally reuses StreamDriveBench_v3/baselines and its installed
+# torch, transformers, accelerate and model-specific dependencies.
