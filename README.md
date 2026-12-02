@@ -71,7 +71,7 @@ Some sources require account registration or license acceptance before download.
 
 Data will be available soon.
 
-## Validate the release
+## Validate
 
 Run the open-source evaluation preflight after making the benchmark release and source media available locally.
 
