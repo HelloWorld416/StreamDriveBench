@@ -59,8 +59,6 @@ python scripts/evaluate_vlms.py \
   --model qwen3-vl-8b --preflight
 ```
 
-The preflight checks release identity, causal windows, frame availability, model files, and the evaluation contract without loading model weights.
-
 ## Evaluation protocol
 
 The default benchmark protocol uses 1 Hz observations and a 15-second causal context window. At a query time `t`, a model receives observations from `max(segment_start, t - 15)` through `t`. Future frames are excluded from the model input.
@@ -91,7 +89,7 @@ Data will be available soon.
 
 ## Paper and citation
 
-The accompanying paper is **“StreamDriveBench: One Event, Three Tests, One Blind Spot.”** The attached manuscript supplied during preparation is a confidential CVPR review copy and is not redistributed in this repository. An arXiv link and the final author list will be added here after the public submission is available.
+If you find this work useful, please cite our paper:
 
 ```bibtex
 @misc{streamdrivebench2027,
