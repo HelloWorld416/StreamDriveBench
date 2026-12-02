@@ -62,6 +62,21 @@ python -m pip install -r requirements.txt
 
 Evaluation scripts accept a local `--release` directory containing the separately distributed benchmark metadata and a local model checkpoint. The original driving videos and prepared frames remain governed by their source dataset terms and are not redistributed here.
 
+## Video preparation
+
+The paper assembles front-facing driving videos from six public sources. StreamDriveBench uses selected sequences and camera streams from these datasets. Download the original media from the official pages below, then follow the separately distributed release metadata to select the benchmark clips and prepare the evaluation frames.
+
+| Source | Role in StreamDriveBench | Download and preparation |
+| --- | --- | --- |
+| [nuScenes](https://www.nuscenes.org/) | Front-facing camera streams from the multimodal driving dataset | [Official download and data format](https://www.nuscenes.org/data-format) |
+| [PIE](https://data.nvision2.eecs.yorku.ca/PIE_dataset/) | Front-facing Toronto driving videos with synchronized vehicle and pedestrian annotations | [Official PIE download page](https://data.nvision2.eecs.yorku.ca/PIE_dataset/) |
+| [KITTI-360](https://www.cvlibs.net/datasets/kitti-360/) | Perspective and fisheye camera sequences from urban driving | [Official KITTI-360 download page](https://www.cvlibs.net/datasets/kitti-360/download.php) |
+| [BDD100K](https://bdd-data.berkeley.edu/) | Front-facing dashcam video clips and driving metadata | [Official data download](https://dl.cv.ethz.ch/bdd100k/data/) |
+| [OpenDV-YouTube](https://github.com/OpenDriveLab/DriveAGI/tree/main/opendv) | Driving videos collected from YouTube with a public video manifest | [Official preparation and raw-video download guide](https://github.com/OpenDriveLab/DriveAGI/tree/main/opendv) |
+| [Boreas](https://github.com/utiasASRL/pyboreas) | Camera sequences from the all-weather autonomous-driving dataset | [AWS Open Data download](https://registry.opendata.aws/boreas/) and [dataset documentation](https://github.com/utiasASRL/pyboreas/blob/master/DATA_REFERENCE.md) |
+
+Some sources require account registration or license acceptance before download. OpenDV-YouTube follows the YouTube license and provides metadata and scripts for re-downloading the raw videos. The benchmark release metadata identifies the selected clips and frame sampling used by the evaluation protocol. Do not commit source videos, extracted frames, or private download credentials to this repository.
+
 ## Validate the release
 
 Run the open-source evaluation preflight after making the benchmark release and source media available locally.
