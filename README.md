@@ -65,6 +65,10 @@ The paper assembles front-facing driving videos from six public sources. StreamD
 
 Some sources require account registration or license acceptance before download. OpenDV-YouTube follows the YouTube license and provides metadata and scripts for re-downloading the raw videos. The benchmark release metadata identifies the selected clips and frame sampling used by the evaluation protocol. Do not commit source videos, extracted frames, or private download credentials to this repository.
 
+## Data
+
+Data will be available soon.
+
 ## Validate the release
 
 Run the open-source evaluation preflight after making the benchmark release and source media available locally.
@@ -108,10 +112,6 @@ Two driving-event examples illustrate event-linked History, Prediction, and Even
 <p align="center">
   <img src="assets/sample_vis.png" width="85%" alt="Comp">
 </p>
-
-## Data
-
-Data will be available soon.
 
 ## Paper and citation
 
