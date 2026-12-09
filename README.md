@@ -117,14 +117,19 @@ Two driving-event examples illustrate event-linked History, Prediction, and Even
 
 ## Paper and citation
 
-If you find this work useful, please cite our paper:
+If you find this work useful, please cite [our paper on arXiv](https://arxiv.org/abs/2612.03793).
 
 ```bibtex
-@misc{streamdrivebench2027,
-  title         = {StreamDriveBench: One Event, Three Tests, One Blind Spot},
-  year          = {2027},
-  howpublished  = {arXiv preprint},
-  note          = {Citation details to be updated with the public arXiv identifier}
+@misc{liu2026streamdrivebench,
+  title         = {{StreamDriveBench}: One Event, Three Tests, One Blind Spot},
+  author        = {Yanghong Liu and Dongming Wu and Peiwen Sun and Shiyun Xiong and
+                   Zhengyu Wang and Haoling Xie and Runwei Guan and Zirui Li and
+                   Xiangyu Yue and Xingping Dong},
+  year          = {2026},
+  eprint        = {2612.03793},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.03793}
 }
 ```
 
