@@ -67,9 +67,9 @@ The paper assembles front-facing driving videos from six public sources. StreamD
 
 Some sources require account registration or license acceptance before download. OpenDV-YouTube follows the YouTube license and provides metadata and scripts for re-downloading the raw videos. The benchmark release metadata identifies the selected clips and frame sampling used by the evaluation protocol. Do not commit source videos, extracted frames, or private download credentials to this repository.
 
-## Data
+## Test data
 
-Data will be available soon.
+Test data will be available soon.
 
 ## Validate
 
